@@ -10,6 +10,42 @@
 - Open XAMPP Control Panel
 - Click "Start" for **Apache** and **MySQL**
 
+-Step 1: Run XAMPP as Administrator
+
+-Close XAMPP
+
+-Right click → Run as Administrator
+
+-(Your log even says you are not running as admin)
+
+-Step 2: Check What is Using Port 3306
+
+-Press Windows + R
+
+-Type:
+
+-services.msc
+
+-Look for something like:
+
+-MySQL
+
+-MySQL80
+
+-MariaDB
+
+-If you see something like:
+
+-MySQL
+
+-MySQL Server 8.0
+
+-MariaDB
+
+- Right click → Stop
+
+-Then try starting MySQL in XAMPP again.
+
 ### 3. Create Database
 - Go to: http://localhost/phpmyadmin
 - Create database: `blood_share`
