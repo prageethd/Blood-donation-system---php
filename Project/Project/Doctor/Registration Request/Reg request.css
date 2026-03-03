@@ -1,0 +1,88 @@
+.parasign{
+
+
+    text-align: center;
+    
+    
+    }
+    
+    
+    .formsign{
+    
+    border-style: solid;
+    margin-left: 20%;
+    margin-right:20% ;
+    border-width: 2px;
+    text-align: center;
+    height: 1200px;
+    }
+    
+    .btnsign{
+    margin: auto;
+    width: 300px;
+    justify-items: center; 
+    color: white;
+    background-color:black;
+    height: 50px;
+    border-radius: 10px;
+    }
+    
+    .signup{
+    
+    border-width: 6px;
+    width: 300px;
+    justify-items: center; 
+    color: black;
+    background-color:orange;
+    height: 45px;
+    border-radius: 10px;
+    }
+    
+    .parasign2{
+    
+    text-align: justify;
+    margin-top: 10px;
+    
+    }
+
+    footer {
+        background-color: royalblue;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+        align-items: center;
+    }
+
+    .reqnotify
+    {
+        border: 1px solid black;
+        margin: 20px;
+        padding: 10px;
+        border-radius: 20px;
+
+    }
+    
+    .seemore {
+        bottom: 10px; 
+        right: 10px;
+        padding: 5px 10px;
+        background-color: #007bff; 
+        border: none; 
+        border-radius: 5px; 
+        cursor: pointer; 
+        margin-left: 1520px;
+    }
+
+    .seemore a
+    {
+        text-decoration: none;
+        color: white; 
+
+    }
+    
+    .see-more:hover {
+        background-color: #0056b3; 
+    }

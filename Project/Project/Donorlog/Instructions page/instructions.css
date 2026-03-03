@@ -1,0 +1,51 @@
+.parainst{
+
+font-size: 30px;
+
+
+}
+
+.btnins{
+
+height: 50px;
+width: 120px;
+background-color: darkred;
+color: #fff;
+border-color: #fff;
+border-radius: 10px;
+font-weight:  bold;
+}
+
+.btnreg{
+
+    height: 40px;
+    width: 80px;
+    background-color:darkorange;
+    border-color: darkorange;
+    float: right;
+    margin-top: 43px;
+    border-radius: 10px;
+    margin-left: 10px;
+    }
+    
+
+
+#content{
+
+    font-size:30px;
+    color: black;
+    margin: 10px;
+}
+
+
+.Pname{
+    display: flex;
+    width : 100%;}
+
+    body{
+
+        background-image: url('Image/download (3).jpg');
+        background-size: cover;
+        background-color: lightblue;
+
+    }

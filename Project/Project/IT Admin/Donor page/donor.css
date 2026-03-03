@@ -1,0 +1,72 @@
+
+
+.addbtn
+{
+    margin-left: 5px;
+    margin-bottom: 20px;
+}
+
+.addbtnnav
+{
+    padding: 5px;
+    border: 1px solid black ;
+    font-size: 15px;
+    text-decoration: none;
+    background-color:royalblue;
+    color: white;
+    border-radius: 5px;
+    
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: royalblue;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2; 
+}
+
+tr:nth-child(odd) {
+    background-color: white; 
+}
+
+
+
+.actionbtn
+{
+    display: flex; 
+    gap: 10px;
+}
+
+.actionbtn .edit
+{
+    padding: 5px;
+    text-decoration: none;
+    background-color: royalblue;
+    border-radius: 5px;
+    color: white;
+}
+
+.actionbtn .delete
+{
+    padding: 5px;
+    text-decoration: none;
+    background-color: red;
+    border-radius: 5px;
+    color: white;
+    border-color: red;
+}
+
+

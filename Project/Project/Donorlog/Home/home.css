@@ -1,0 +1,163 @@
+
+body{
+
+  background-color: darkcyan;
+    background-image: url('pngtree-world-blood-donor-day-background-image_1074492.jpg');
+}
+
+
+.parahome{
+
+text-align: center;
+border-width: 9%;
+border-style: solid;
+width: 340px;
+display: inline-block;
+vertical-align: top;
+border-radius: 10px;
+background-color: black;
+color:white;
+margin-top: 1px;
+padding: 3px;
+}
+
+
+*{
+
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+
+.slider{
+
+
+z-index: -1;
+width: 600px;
+overflow: hidden;
+height: 500px;
+}
+
+.images{
+    display: flex;
+    width : 100%;
+     
+}
+
+.images img{
+
+border-radius: 10px;
+height: 400px;
+width:100%;
+transition: all 0.15s ease;
+}
+
+.images input {
+
+    display: none;
+}
+
+.dots {
+
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+
+
+.dots label{
+height: 20px;
+width: 20px;
+border-radius: 50%;
+border: solid red;
+cursor: pointer;
+transition: all 0.15s ease;
+margin: 5px;
+}
+
+.dots label:hover{
+ background : red;
+}
+
+
+#img1:checked ~ .m1{
+margin-left : 0;
+
+}
+
+
+#img2:checked ~ .m2{
+    margin-left: -100%;
+    
+    }
+
+    
+#img3:checked ~ .m3{
+    margin-left: -200%;
+    
+    }
+
+    
+#img4:checked ~ .m4{
+    margin-left: -300%;
+    
+    }
+
+.parahome2{
+
+display: inline-block;
+vertical-align: top;
+
+}
+
+.formhome{
+    
+    border-style: solid;
+    border-radius: 10px;
+    align-items: center;
+    width: 900px; 
+    height: 450px;
+}
+
+.b1{
+
+height: 20px;
+color: white;
+background-color: cornflowerblue;
+border-radius: 10px;
+width: 80px;
+border-color: aliceblue;
+}
+
+.btnreg{
+
+height: 40px;
+text-decoration: none;
+color: white;
+width: 80px;
+background-color:darkorange;
+border-color: darkorange;
+float: right;
+border-radius: 10px;
+margin-top: 43px;
+margin-left: 10px;
+
+}
+
+.btnreg a
+{
+  text-decoration: none;
+  color: white;
+
+}
+
+
+.om{
+
+position: absolute;
+margin-top: 5%;
+margin-left: 200px;
+color: black;
+}
+

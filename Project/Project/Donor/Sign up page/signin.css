@@ -1,0 +1,46 @@
+.parasign{
+
+
+text-align: center;
+
+
+}
+
+
+.formsign{
+
+border-style: solid;
+margin-left: 20%;
+margin-right:20% ;
+border-width: 2px;
+text-align: center;
+height: 1200px;
+}
+
+.btnsign{
+margin: auto;
+width: 300px;
+justify-items: center; 
+color: white;
+background-color:black;
+height: 50px;
+border-radius: 10px;
+}
+
+.signup{
+
+border-width: 6px;
+width: 300px;
+justify-items: center; 
+color: black;
+background-color:orange;
+height: 45px;
+border-radius: 10px;
+}
+
+.parasign2{
+
+text-align: justify;
+margin-top: 10px;
+
+}

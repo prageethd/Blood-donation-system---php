@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width = device-width, initial-scale = 1.0"/>
+    <title>Calendar</title>
+
+    <link rel="stylesheet" href="Calendar page\Calendarcss.css">
+    <link rel="stylesheet" href="Header and footer/headerandfooter.css"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+</head>
+
+<body>
+
+    
+    <div class="header">
+
+        <img class="Pname" src="Image/Bl.jpg" alt="pname image"/>
+        
+    </div>
+
+    <ul class="navbar" id="navbar">
+
+        <li class="menuicon" id="menuicon">☰</li>
+        <li><a href="Dashboard.html">Dashboard</a></li>
+        <li><a href="Donor.html">Donor</a></li>
+        <li><a href="Volunteer.html">Volunteer</a></li>
+        <li><a href="Doctor.html">Doctor</a></li>
+        <li><a href="Manager.html">Manager</a></li>
+        <li><a href="Event.html">Event</a></li>
+        
+    </ul>
+
+    <ul class="navmenu" id="navmenu">
+
+
+         <li><div class="cancelbtn" id ="mbartop"><i class="material-icons" id="cancelicon">close</i></div></li>
+        <li><a href="Dashboard.html" class="first">Dashboard</a></li>
+        <li><a href="Donor.html">Donor</a></li>
+        <li><a href="Volunteer.html">Volunteer</a></li>
+        <li><a href="Doctor.html">Doctor</a></li>
+        <li><a href="Manager.html">Manager</a></li>
+        <li><a href="Event.html">Event</a></li>
+        <li><a href="Calendar.html" class="active" id="active">Calendar</a></li>
+        
+    </ul>
+
+    <div class = "calendar">
+        
+        <div class="calendar-header">
+    
+            <input type ="button" value="<" id = "back" />
+
+            <p id="currentdate"></p>
+
+            <input type ="button" value=">" id = "forward"/>
+    
+        </div>
+
+        <hr/>
+
+        <table id="table" ></table>
+
+    </div>
+
+    <script src="Header and footer/navmenu.js"></script>
+    <script src="Calendar page\Calendarjs.js"></script>
+
+
+
+   
+</body>
+
+</html>

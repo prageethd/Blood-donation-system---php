@@ -1,0 +1,43 @@
+.events{
+
+border-style: solid;
+border-radius: 20px;
+text-align: center;
+font-size: larger;
+background-color: orange;
+background-size: cover ;
+margin-left: 3%;
+width: 200px;
+display: inline-block;
+width: 25%;
+vertical-align: top;
+color: black;
+}
+
+
+.btnevent{
+    
+    margin-left: 70%;
+    font-size: 19px;
+    color: orangered;
+    background-color: black;
+    border-radius: 20px ;
+    border-color: whitesmoke;
+}
+
+.btnreg{
+
+    height: 40px;
+    width: 80px;
+    background-color:white;
+    border-color: darkorange;
+    border-radius: 10px;
+    margin-left: 20px;
+    
+    
+    }
+
+body{
+
+    background-image: url('/Image/images.png') ;
+}    

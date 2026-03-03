@@ -1,0 +1,345 @@
+body
+{
+    margin: 0;
+    
+    padding: 0;
+}
+
+.header
+{
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.header .Pname
+{
+    margin-top: 10px;
+
+    width: 350px;
+}
+
+
+.pname
+{
+    text-align: center;
+
+}
+
+
+.navbar
+{
+    display: flex;
+
+    position: sticky;
+    
+    top: 0;
+
+    flex-direction: row;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    padding: 10px;
+
+    border: 1px solid black;
+
+    border-left: 0px;
+
+    border-right: 0px;
+
+    background-color:white;
+
+    gap: 25px;
+
+    list-style-type: none;
+
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.menuicon
+{
+  
+   font-size: x-large;
+
+   margin-right: auto;
+
+   cursor: pointer;
+}
+
+.menuicon:hover
+{
+  color: royalblue;
+}
+
+
+
+.navbar li a
+{
+    text-decoration: none;
+
+    color: black;
+
+    padding: 5px 10px; 
+
+    border: 1px solid transparent; 
+
+    border-radius: 20px;
+     
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s; 
+
+}
+
+.navbar li a:hover
+{
+    border-color: royalblue;
+
+    color: red;
+
+}
+
+
+.navbar li a.active
+{
+    background-color: royalblue;
+
+    color: white;
+
+    border-radius: 20px;
+
+}
+
+.navbar li a.active:hover
+{
+    border-color: royalblue;
+    
+    background-color: white;
+
+    color: red;
+
+}
+
+
+.navmenu 
+{
+    position: fixed;
+
+    top: 89.39583587646484px;
+
+    left: -100%; 
+
+    width: 25%; 
+
+    border: 1px solid black;
+
+    background-color: white;
+
+    list-style-type: none;
+
+    transition: left 0.6s ease;
+
+    height: 100%;
+
+    padding-left: 0px;
+
+    border-left: 0px;
+
+    border-right: 0px;
+
+    background-color: royalblue;
+
+    z-index: 1000;
+
+    box-shadow: 5px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+.navmenu.openandclose 
+{
+    left: 0;
+
+}
+
+.navmenu li .cancelbtn
+{
+    display: flex;
+
+    color: black;
+
+    padding: 8.5px;
+
+    border: 1px solid black;
+
+    border-top-right-radius: 10px;
+
+    border-bottom-right-radius: 10px;
+
+    margin-top: 0px;
+
+    width: 108%;
+
+    border-left: 0px;
+
+    border-top: 0px;
+
+    border-bottom: 0px;
+
+    background-color: royalblue;
+
+    justify-content: right;
+
+    box-shadow: 5px 1px 5px rgba(0, 0, 0, 0.5);
+
+}
+
+.navmenu li .material-icons
+{
+    font-size: 35px;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.navmenu li .material-icons:hover
+{
+   color: red;
+}
+
+
+.navmenu li a
+{
+    display: block;
+
+    text-decoration: none;
+
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+   
+}
+
+.navmenu li a.active
+{
+    background-color: lightblue;
+
+    color: black;
+
+    margin-left: 50px;
+
+    border-top-left-radius: 50px;
+
+    border-bottom-left-radius: 50px;
+
+    box-shadow: 10px 0px lightblue; 
+
+    
+}
+
+.navmenu li a:hover
+{
+    background-color: lightblue;
+
+    color: red;
+
+    margin-left: 50px;
+
+    border-top-left-radius: 50px;
+
+    border-bottom-left-radius: 50px;
+
+    transition:  margin-left 0.6s, color 0.6s; 
+
+    box-shadow: 10px 0px lightblue; 
+
+}
+
+
+.navmenu li .first
+{
+    margin-top: 25px;
+}.imagedash{
+    top:50px;
+}
+footer{
+    background-color: royalblue;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    width:100%;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.footer-content{
+    margin-bottom: 10px;
+}
+
+.footer-content p{
+    margin:0;
+    padding: 0;
+}
+
+.footer-bottom{
+    border-top: 1px royalblue;
+    padding-top: 20px;
+}
+
+.socials{
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.socials li{
+    display: inline;
+    margin: 0 10px;
+}
+
+.socials li a{
+    color: black;
+    text-decoration: none;
+}
+
+.socials li a:hover{
+    text-decoration: none;
+    color:red;
+}
+
+button{
+    background-color: pink;
+    border-radius: 20px;
+    border-color: orange;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.thaimage{
+    margin-left: 800px;
+    border-radius: 50px;
+    width: 600px;
+}
+
+.etable{
+    margin-left: 50px;
+    margin-top: 50px;
+    background-color: pink;
+    border-color: royalblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

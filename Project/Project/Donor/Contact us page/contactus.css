@@ -1,0 +1,74 @@
+.paracontact{
+    margin : auto;
+    text-align: center;
+    font-size: 40px;
+    border-style: solid; width: 50%;
+    height: 50px;
+    border-radius: 20px;
+    background-color:white;
+    color:maroon;
+}
+.img{
+    border-style: solid;
+    padding: auto;
+  margin-left: 6.5%;
+  height: 150px;
+  
+}
+.btn{
+    text-align: center;
+    height: 80px;
+    width: 160px;
+    margin-left: 5px;
+    background-color: darkred;
+    color: white;
+    border-radius: 10px;
+    
+}
+.btnreg{
+
+height: 40px;
+width: 80px;
+background-color:darkorange;
+border-color: darkorange;
+float: right;
+margin-top: 43px;
+border-radius: 10px;
+margin-left: 10px;
+
+    }
+
+.contactdiv{
+
+display: inline-block;
+
+vertical-align: top;
+font-size: 30px;
+
+}
+
+.tel{
+
+margin-left: 100px;
+font-size: 30px;
+color: brown;
+
+}
+.divcon{
+
+font-size: 20px;
+
+}
+
+
+#tel{margin-left: 200px; font-size: 30px; }
+#address{margin-left: 200px;font-size: 30px;}
+#email{margin-left: 200px;font-size: 30px;}
+#social{margin-left: 200px;font-size: 30px;}
+
+
+body{
+
+    background-color: lightblue;
+}
+

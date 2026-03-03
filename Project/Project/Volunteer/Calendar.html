@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width = device-width, initial-scale = 1.0"/>
+    <title>Calendar</title>
+
+    <link rel="stylesheet" href="Calendar page\Calendarcss.css">
+    <link rel="stylesheet" href="Header and footer/headerandfooter.css"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+</head>
+
+<body bgcolor="lightblue">
+
+    
+        <div class="header">
+
+            <img class="Pname" src="Image/Bl.jpg" alt="pname image"/>
+        
+        </div>
+
+        <ul class="navbar" id="navbar">
+
+            <li class="menuicon" id="menuicon">☰</li>
+            <li><a href="Dashboard.php">Dashboard</a></li>
+            <li><a href="Request.php">Request</a></li>
+            <li><a href="Review.html">Review</a></li>
+            <li><a href="History.html">History</a></li>
+        
+        </ul>
+
+        <ul class="navmenu" id="navmenu">
+
+
+            <li><div class="cancelbtn" id ="mbartop"><i class="material-icons" id="cancelicon">close</i></div></li>
+            <li><a href="Dashboard.php" class="first">Dashboard</a></li>
+            <li><a href="Request.php">Request</a></li>
+            <li><a href="Review.html">Review</a></li>
+            <li><a href="History.html">History</a></li>
+            <li><a href="Calendar.html"  class="active" id="active">Calendar</a></li>
+        
+        </ul>
+    <div class = "calendar">
+        
+        <div class="calendar-header">
+    
+            <input type ="button" value="<" id = "back" />
+
+            <p id="currentdate"></p>
+
+            <input type ="button" value=">" id = "forward"/>
+    
+        </div>
+
+        <hr/>
+
+        <table id="table" ></table>
+
+    </div>
+    <hr>
+
+    <script src="Header and footer/navmenu.js"></script>
+    <script src="Calendar page\Calendarjs.js"></script>
+
+
+
+   
+</body>
+
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2024 Blood Share | All rights reserved.</p>
+        <ul class="socials">
+            <button><li><a href="https://www.facebook.com/">Facebook</a></li></button>
+            <button><li><a href="https://www.instagram.com/">Instagram</a></li></button>
+            <button><li><a href="https://www.youtube.com/">YouTube</a></li></button>
+            <button><li><a href="https://www.linkedin.com/uas/login-submit">LinkedIn</a></li></button>
+        </ul>
+    </div>
+    </footer>
+
+</html>

@@ -1,0 +1,54 @@
+.paracontact{
+    margin : auto;
+    text-align: center;
+    font-size: 40px;
+    border-style: solid; width: 50%;
+    height: 50px;
+    border-radius: 20px;
+    background-color:white;
+    color:maroon;
+}
+.img{
+    border-style: solid;
+    padding: auto;
+  margin-left: 6.5%;
+  height: 150px;
+}
+.btn{
+    text-align: center;
+    height: 80px;
+    width: 160px;
+    margin-left: 5px;
+    background-color: darkred;
+    color: white;
+    border-radius: 10px;
+    
+}
+.btnreg{
+
+    height: 40px;
+    width: 80px;
+    background-color:white;
+    border-color: darkorange;
+    
+    
+    }
+
+.contactdiv{
+
+display: inline-block;
+vertical-align: top;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,27 @@
+.parainst{
+
+font-size: 30px;
+
+
+}
+
+.btnins{
+
+height: 50px;
+width: 120px;
+background-color: darkred;
+color: #fff;
+border-color: #fff;
+border-radius: 10px;
+font-weight:  bold;
+}
+
+.btnreg{
+
+    height: 40px;
+    width: 80px;
+    background-color:white;
+    border-color: darkorange;
+    
+    
+    }

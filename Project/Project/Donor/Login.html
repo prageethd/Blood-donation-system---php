@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Login</title>
+
+        <meta charset="UTF-8"/>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <link rel="stylesheet" href="Header and footer/headerandfooter.css"/>
+<link rel="stylesheet" href="Login page/login.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+
+    </head>
+
+    <body>
+
+        <div class="header">
+
+        <img class="Pname" src="Image/Bl.jpg" alt="pname image"/>
+        
+        </div>
+
+        <ul class="navbar" id="navbar">
+
+            <li class="menuicon" id="menuicon">☰</li>
+            <li><a href="Home.html" class="active">Home</a></li>
+            <li><a href="Event.php">Events</a></li>
+            <li><a href="Instructions.html">Instructions</a></li>
+            <li><a href="ContactUs.html">Contact Us</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+        
+        </ul>
+
+        <ul class="navmenu" id="navmenu">
+
+
+            <li><div class="cancelbtn" id ="mbartop"><i class="material-icons" id="cancelicon">close</i></div></li>
+            <li><a href="Home.html" class="active first" id="active">Home</a></li>
+            <li><a href="Event.php">Events</a></li>
+            <li><a href="Instructions.html">Instructions</a></li>
+            <li><a href="ContactUs.html">Contact Us</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="Calendar.html">Calendar</a></li>
+        
+        </ul>
+        <hr><hr> <h1><p class="login" ><center>Login</center></p></h1>
+      
+  
+    <br><center>
+    <fieldset class="fieldform"> 
+        <form method="post" action="Vloginsession.php" class="frlogin">
+        <center> <button class="btndonvol"> Donor/Volunteer</button> </center> <br><br>  
+         NIC <input type="text" class="pword" name="NIC"><br><br>
+         password <input type="password" class="pword" name="Password"> <br><br><br>
+        <center><button> Sign IN  </button><br><br></center>
+        <a href="update_password.html"> forgot password? create a new password</a><br><br>
+        
+        <a href="SignUp.html">  Dont have account? create your account. </a> <br>
+        </form>
+       
+        <form method="post" action="Sloginsession.php" class="frlogin">
+            <center> <button class="btndonvol"> Staff</button> </center> <br><br>  
+            Email<input type="text" class="pword" name="Email"> <br><br>
+            password <input type="password" class="pword" name="Password"> <br><br><br>
+           <center><button>Sign IN</button><br><br></center>
+           <a href="update_password.html"> forgot password? create new password.</a><br><br>
+           
+           </form>
+
+       
+        <script src="Header and footer\navmenu.js"></script>
+
+     </fieldset>  </center>
+    </body>
+</html>
